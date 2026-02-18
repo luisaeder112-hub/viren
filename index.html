@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Viren – Wie Krankheit entsteht</title>
+  <style>
+	body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #102210; /* dunkles Waldgrün */ color: #e6f0e6; /* sanftes Cremegrün für Text */ line-height: 1.6; transition: background 0.3s, color 0.3s; } /* Header */ header { background: linear-gradient(90deg, #1b3a1b, #3c7a3c); /* sanfte Naturverläufe */ padding: 25px 20px; text-align: center; border-bottom: 3px solid #224422; box-shadow: 0 4px 8px rgba(0,0,0,0.2); } header h1 { margin: 0; font-size: 2.8em; text-shadow: 1px 1px 4px rgba(0,0,0,0.5); letter-spacing: 1px; color: #dff3d6; /* hellgrünlich-creme */ } /* Navigation */ nav { margin-top: 15px; } nav a { color: #e6f0e6; text-decoration: none; margin: 0 12px; font-weight: 600; padding: 8px 16px; border-radius: 6px; transition: background 0.3s, transform 0.2s; } nav a:hover { background: #2e6230; /* weicheres Grün beim Hover */ transform: scale(1.05); } /* Main Content */ main { padding: 25px 20px; max-width: 1200px; margin: auto; } /* Abschnitt Überschriften */ h2 { background: linear-gradient(90deg, #2e6230, #5aa45a); padding: 12px 15px; border-radius: 10px; color: #f0f9f0; text-shadow: 1px 1px 3px rgba(0,0,0,0.3); } h3 { color: #b8e0b8; margin-top: 20px; } /* Paragraphen */ p { margin-bottom: 18px; line-height: 1.7; color: #d9f0d9; /* sanftes Textgrün */ } /* Tabellen */ table { width: 100%; border-collapse: collapse; margin-bottom: 25px; background: #1f3a1f; /* sanftes Waldgrün */ border-radius: 10px; overflow: hidden; box-shadow: 0 2px 5px rgba(0,0,0,0.2); } th, td { padding: 14px; text-align: left; } th { background: #5aa45a; color: #f0f9f0; font-weight: 600; letter-spacing: 0.5px; } td { border-bottom: 1px solid #2e6230; } tr:hover { background: #3c7a3c; transition: background 0.2s; } /* Listen */ ul { list-style-type: disc; padding-left: 25px; } li { margin-bottom: 10px; } /* Footer */ footer { background: #1b3a1b; text-align: center; padding: 20px; margin-top: 30px; border-top: 3px solid #224422; box-shadow: inset 0 4px 8px rgba(0,0,0,0.15); font-size: 0.95em; color: #dff3d6; }
+/* Quiz Sektion */
+#quiz {
+    background: #1f3a1f; /* leicht abgehobenes Dunkelgrün */
+    padding: 25px 20px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#quiz h2 {
+    background: linear-gradient(90deg, #5aa45a, #2e6230);
+    padding: 10px 15px;
+    border-radius: 8px;
+    color: #f0f9f0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+    margin-bottom: 20px;
+}
+
+#quiz p {
+    margin-bottom: 20px;
+    color: #d9f0d9;
+}
+
+fieldset {
+    border: 2px solid #3c7a3c;
+    border-radius: 10px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    background: #224422;
+}
+
+legend {
+    font-weight: 600;
+    color: #f0f9f0;
+    padding: 0 5px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+    cursor: pointer;
+    color: #d9f0d9;
+    transition: color 0.2s;
+}
+
+label:hover {
+    color: #ffffff;
+}
+
+input[type="radio"] {
+    margin-right: 10px;
+}
+
+/* Button */
+button {
+    background: #5aa45a;
+    color: #f0f9f0;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #3c7a3c;
+    transform: scale(1.05);
+}
+
+/* Quiz Ergebnis */
+#quiz-result {
+    margin-top: 20px;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #e6f0e6;
+    padding: 12px;
+    border-radius: 8px;
+    background: #2e6230;
+    box-shadow: inset 0 2px 5px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Viren – Wie Krankheit entsteht</h1>
+  <h3>Klicke auf die Themengebiete</h3>
+  <nav>
+    <a href="#erklaerung">Erklärung</a>
+    <a href="#unterschied">Bakterien vs Viren</a>
+    <a href="#infektion">Infektion</a>
+    <a href="#schutz">Fieber als Schutz?</a>
+    <a href="#hygiene">Hygiene</a>
+    <a href="#quiz">Quiz</a>
+    <a href="#quellen">Quellen</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="erklaerung">
+  <h2> Erklärung</h2>
+  <h3>Was sind Viren überhaupt?</h3>
+  <p>
+    Viren sind infektiöse Partikel aus Nukleinsäuren und Proteinen,
+    manchmal mit einer Virushülle. Ihre genetische Information ermöglicht
+    die Vermehrung, wobei sie Wirtszellen nutzen, da sie keinen eigenen
+    Stoffwechsel haben und somit keine Lebewesen sind.
+    Außerhalb von Zellen nennt man sie Virionen.
+  </p>
+</section>
+
+<section id="unterschied">
+  <h2> Bakterien vs. Viren</h2>
+
+  <table>
+    <tr>
+      <th>Eigenschaften</th>
+      <th>Bakterien</th>
+      <th>Viren</th>
+    </tr>
+    <tr>
+      <td>Größe</td>
+      <td>größer</td>
+      <td>extrem klein</td>
+    </tr>
+    <tr>
+      <td>Lebendig</td>
+      <td>ja</td>
+      <td>nein</td>
+    </tr>
+    <tr>
+      <td>Vermehrung</td>
+      <td>selbstständig</td>
+      <td>nur in Körperzellen</td>
+    </tr>
+    <tr>
+      <td>Behandlung</td>
+      <td>Antibiotika helfen</td>
+      <td>Antibiotika wirkungslos</td>
+    </tr>
+  </table>
+
+  <h3>Bekannte Viren</h3>
+  <ul>
+    <li>Erkältungen</li>
+    <li>Norovirus (Magen-Darm-Grippe)</li>
+    <li>COVID-19</li>
+    <li>HPV (Humanes Papillomvirus)</li>
+  </ul>
+</section>
+
+<section id="infektion">
+  <h2> Gefahren im Alltag</h2>
+  <h3>Wie Viren uns infizieren</h3>
+  <p>
+    Viren gelangen meist über Mund und Nase in den Körper (Atemwege).
+    Andere werden über den Verdauungstrakt aufgenommen oder beim
+    Geschlechtsverkehr übertragen. Auch Augen und verletzte Haut
+    können Eintrittspforten sein. Intakte Haut schützt, Schleimhäute
+    dagegen können von Viren durchdrungen werden.
+  </p>
+</section>
+
+<section id="schutz">
+  <h2> Warum Fieber gut ist</h2>
+  <p>
+    Das Immunsystem schützt unseren Körper vor Viren. Dringen Viren ein,
+    bildet der Körper Antikörper, die sie bekämpfen. Fieber hilft dabei,
+    weil sich Viren bei höherer Temperatur schlechter vermehren.
+    Nach einer Infektion merkt sich der Körper den Erreger und kann
+    beim nächsten Kontakt schneller reagieren. Impfungen nutzen
+    genau diesen Schutzmechanismus.
+  </p>
+</section>
+
+<section id="hygiene">
+  <h2> Die wirksamste Prävention</h2>
+  <p>
+    Zum Schutz vor Viren sollte man regelmäßig die Hände waschen und
+    beim Husten oder Niesen die Armbeuge benutzen. Kranke Menschen
+    sollten Abstand zu anderen halten. Impfungen und ein gesunder
+    Lebensstil stärken zusätzlich das Immunsystem.
+  </p>
+</section>
+
+<section id="quiz">
+  <h2>Quiz zu Viren</h2>
+  <p>Teste dein Wissen über Viren und ihre Eigenschaften!</p>
+
+  <form id="virus-quiz">
+    <!-- Frage 1 -->
+    <fieldset>
+      <legend>1. Sind Viren lebendig?</legend>
+      <label><input type="radio" name="q1" value="falsch"> Ja, sie sind lebendig</label><br>
+      <label><input type="radio" name="q1" value="richtig"> Nein, sie sind nicht lebendig</label>
+    </fieldset>
+
+    <!-- Frage 2 -->
+    <fieldset>
+      <legend>2. Wie vermehren sich Viren?</legend>
+      <label><input type="radio" name="q2" value="falsch"> Selbstständig wie Bakterien</label><br>
+      <label><input type="radio" name="q2" value="richtig"> Nur innerhalb von Wirtszellen</label>
+    </fieldset>
+
+    <!-- Frage 3 -->
+    <fieldset>
+      <legend>3. Welche Krankheit wird durch einen Virus verursacht?</legend>
+      <label><input type="radio" name="q3" value="richtig"> COVID-19</label><br>
+      <label><input type="radio" name="q3" value="falsch"> Lebensmittelvergiftung durch Salmonellen</label>
+    </fieldset>
+
+    <!-- Frage 4 -->
+    <fieldset>
+      <legend>4. Warum ist Fieber bei einer Infektion hilfreich?</legend>
+      <label><input type="radio" name="q4" value="richtig"> Viren vermehren sich schlechter bei höherer Temperatur</label><br>
+      <label><input type="radio" name="q4" value="falsch"> Es zerstört die Antikörper</label>
+    </fieldset>
+
+    <button type="button" onclick="checkQuiz()">Antworten prüfen</button>
+  </form>
+
+  <p id="quiz-result"></p>
+</section>
+
+<script>
+function checkQuiz() {
+  let score = 0;
+  const answers = {
+    q1: 'richtig',
+    q2: 'richtig',
+    q3: 'richtig',
+    q4: 'richtig'
+  };
+
+  for (let q in answers) {
+    const userAnswer = document.querySelector(`input[name="${q}"]:checked`);
+    if (userAnswer && userAnswer.value === answers[q]) {
+      score++;
+    }
+  }
+
+  const resultText = `Du hast ${score} von ${Object.keys(answers).length} Punkten erreicht.`;
+  document.getElementById('quiz-result').innerText = resultText;
+}
+</script>
+<section id="quellen">
+  <h2>Quellen</h2>
+  <ul>
+    <li>Infektionsschutz.de. (O.d.). Viren.
+	https://www.infektionsschutz.de/infektionen/erregerarten/viren/</li>
+    <li>netdoktor.de. (27.09.2024). Viren.
+    https://www.netdoktor.de/krankheiten/infektionen/viren/</li>
+    <li>netdoktor.de. (8.10.2024). Immunsystem. 
+	https://www.netdoktor.de/anatomie/immunsystem/</li>
+    <li>BARMER. (22.04.2025). Infektionsschutz: Wie Sie sich vor Infektionen schützen können.
+	https://www.barmer.de/gesundheit-verstehen/koerper/vorsorge-und-frueherkennung/infektionsschutz-1004086</li>
+	<li>Clevland Clinic. (23.11.2022). Viral Infection. 
+	https://my.clevelandclinic.org/health/diseases/24473-viral-infection</li>
+ </ul>
+</section>
+
+
+</main>
+
+<footer>
+  <p>Danke für den Besuch - Luisa, Sherin, Jolina, Caroline, Lisanne</p>
+</footer>
+
+</body>
+</html>
